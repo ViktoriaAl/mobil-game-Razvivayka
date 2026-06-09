@@ -1,0 +1,13 @@
+Library/
+Temp/
+obj/
+Build/
+Logs/
+UserSettings/
+MemoryCaptures/
+
+*.csptoj
+*.sln
+
+*.apk
+*.aab

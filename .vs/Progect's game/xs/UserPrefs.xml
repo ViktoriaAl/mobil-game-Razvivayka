@@ -1,0 +1,39 @@
+﻿<Properties StartupConfiguration="{03A623DD-F059-B6E2-97BC-B090C15D2D1D}|">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/script/menu.cs">
+    <Files>
+      <File FileName="Assets/script/SceneChanger.cs" Line="14" Column="9" />
+      <File FileName="Assets/script/gamecontr.cs" />
+      <File FileName="Assets/script/levlchanger.cs" />
+      <File FileName="Assets/script/formoreansw.cs" />
+      <File FileName="Assets/script/money.cs" />
+      <File FileName="Assets/script/mai.cs" />
+      <File FileName="Assets/script/menu.cs" Line="12" Column="37" />
+      <File FileName="Assets/script/subjcontrol.cs" />
+      <File FileName="Assets/script/trulygm.cs" Line="23" Column="1" />
+      <File FileName="Assets/script/fonchanger.cs" />
+      <File FileName="Assets/script/fonselect.cs" />
+      <File FileName="Assets/script/BuyFon.cs" />
+      <File FileName="Assets/script/fonss.cs" />
+      <File FileName="Assets/script/audio1.cs" />
+      <File FileName="Assets/script/audio2.cs" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="Progect's game" expanded="True">
+            <Node name="Assets" expanded="True" selected="True">
+              <Node name="script" expanded="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="57bf7926-a4b2-419a-b94f-fceb9b23c3c6" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+</Properties>

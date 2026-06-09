@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/menu.unity
+    guid: f2d4e8b847bd646db9892e628178a3a5
+  - enabled: 1
+    path: Assets/Scenes/m_lev1.unity
+    guid: 6da2498a1cf6749ca8c6df08a1458009
+  - enabled: 1
+    path: Assets/Scenes/m_lev2.unity
+    guid: 6ab16ce137fc64e068578a4b8fb3cb72
+  - enabled: 1
+    path: Assets/Scenes/m_lev3.unity
+    guid: 5421cebde85c7435bbea76ff171b543d
+  - enabled: 1
+    path: Assets/Scenes/m_lev4.unity
+    guid: 2d463ff2f29a3488caf0f14e5bdf6ae4
+  - enabled: 1
+    path: Assets/Scenes/m_lev5.unity
+    guid: 253fe070292c64a839ae0fcd66af12ea
+  - enabled: 1
+    path: Assets/Scenes/r_lev1.unity
+    guid: ff3141a0ac5de4fd2bf5e3ca6a668161
+  - enabled: 1
+    path: Assets/Scenes/r_lev2.unity
+    guid: b9cfa0b9614a345cb81cd73926f827de
+  - enabled: 1
+    path: Assets/Scenes/r_lev3.unity
+    guid: 1d8dd5843910a44eb89d9c64795f2c18
+  - enabled: 1
+    path: Assets/Scenes/r_lev4.unity
+    guid: 8dd56e0b8bc27488aa0b51667bb360e5
+  - enabled: 1
+    path: Assets/Scenes/r_lev5.unity
+    guid: 0c5a3b6823acc4092bd594727413db20
+  m_configObjects: {}

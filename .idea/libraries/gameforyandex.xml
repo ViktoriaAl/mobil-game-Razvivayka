@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="gameforyandex">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/gameforyandex.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
